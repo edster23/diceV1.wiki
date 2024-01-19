@@ -6,6 +6,6 @@ paste an image here
 ![image](https://github.com/edster23/diceV1/assets/25695246/92fcb5ee-6af1-4669-a3ad-6d9aeb19afe2)
 
 What about some code here
-`String test = "Testing"`
-`testing.replaceAll("m", "abc")`
-`println testing`
+`String test = "Testing"
+testing.replaceAll("m", "abc")
+println testing`
