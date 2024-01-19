@@ -1,5 +1,7 @@
 This is a test wiki to see what I can do in it.
 
+[Link to page 2](https://github.com/edster23/diceV1/wiki/Page-2)
+
 # What does h1 look like
 
 paste an image here
